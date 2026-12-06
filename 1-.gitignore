@@ -1,0 +1,5 @@
+creditcard.csv
+model.joblib
+scored_transactions.csv
+__pycache__/
+*.pyc

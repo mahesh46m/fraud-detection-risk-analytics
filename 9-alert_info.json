@@ -1,0 +1,9 @@
+{
+  "alert_threshold_score": 0.0929,
+  "alerts": 2849,
+  "frauds_in_alerts": 469,
+  "frauds_total": 492,
+  "avg_alert_amount": 58.19,
+  "avg_nonalert_amount": 88.65,
+  "alert_hours_with_fraud": 46
+}

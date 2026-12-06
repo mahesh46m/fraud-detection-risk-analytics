@@ -1,0 +1,33 @@
+{
+  "dataset": "ULB/Worldline credit-card transactions, Sept 2013 (OpenML 1597)",
+  "rows": 284807,
+  "frauds": 492,
+  "fraud_rate_pct": 0.173,
+  "split": "70/30 stratified, random_state=42",
+  "results": {
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "roc_auc": 0.9681,
+      "pr_auc": 0.705,
+      "alert_queue_top_1pct": {
+        "alerts": 854,
+        "frauds_caught": 127,
+        "precision": 0.1487,
+        "recall": 0.8581
+      }
+    },
+    "random_forest": {
+      "model": "random_forest",
+      "roc_auc": 0.9751,
+      "pr_auc": 0.7807,
+      "alert_queue_top_1pct": {
+        "alerts": 854,
+        "frauds_caught": 125,
+        "precision": 0.1464,
+        "recall": 0.8446
+      }
+    }
+  },
+  "selected_model": "random_forest",
+  "alert_rule": "top 1% of model scores"
+}
